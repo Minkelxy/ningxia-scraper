@@ -6,7 +6,7 @@
 |------|-----|
 | 源仓库 | [Minkelxy/ningxia-tourism](https://github.com/Minkelxy/ningxia-tourism) |
 | 源路径 | [`src/content/journal/wuzhong-morning-tea-ordering.md`](https://github.com/Minkelxy/ningxia-tourism/blob/main/src/content/journal/wuzhong-morning-tea-ordering.md) |
-| 抓取日期(UTC) | 2026-12-04T01:47:47 |
+| 抓取日期(UTC) | 2026-12-05T08:49:32 |
 | 文件大小 | 4857 bytes |
 | 源 commit sha | `e1c63d202f35` |
 
