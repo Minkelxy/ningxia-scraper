@@ -6,7 +6,7 @@
 |------|-----|
 | 源仓库 | [Minkelxy/ningxia-tourism](https://github.com/Minkelxy/ningxia-tourism) |
 | 源路径 | [`src/content/journal/yinchuan-zhongwei-transport-choice.md`](https://github.com/Minkelxy/ningxia-tourism/blob/main/src/content/journal/yinchuan-zhongwei-transport-choice.md) |
-| 抓取日期(UTC) | 2026-12-08T11:41:16 |
+| 抓取日期(UTC) | 2026-12-09T12:23:38 |
 | 文件大小 | 2569 bytes |
 | 源 commit sha | `06b9dec1711c` |
 
