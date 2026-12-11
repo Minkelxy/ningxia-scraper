@@ -6,7 +6,7 @@
 |------|-----|
 | 源仓库 | [Minkelxy/ningxia-tourism](https://github.com/Minkelxy/ningxia-tourism) |
 | 源路径 | [`src/content/journal/huanghe-landmarks-difference.md`](https://github.com/Minkelxy/ningxia-tourism/blob/main/src/content/journal/huanghe-landmarks-difference.md) |
-| 抓取日期(UTC) | 2026-12-10T15:06:32 |
+| 抓取日期(UTC) | 2026-12-11T16:07:07 |
 | 文件大小 | 3999 bytes |
 | 源 commit sha | `b9113273fc33` |
 
