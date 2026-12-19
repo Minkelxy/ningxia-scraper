@@ -1,6 +1,6 @@
 # 📚 宁夏旅游 素材库 · 浏览总览
 
-> 由 GitHub Actions [`Daily Ingest & Publish`](../.github/workflows/daily-ingest-publish.yml) 自动维护 · 最后更新于 `2026-12-18 06:18 UTC`
+> 由 GitHub Actions [`Daily Ingest & Publish`](../.github/workflows/daily-ingest-publish.yml) 自动维护 · 最后更新于 `2026-12-19 05:57 UTC`
 
 ## 📊 数据规模
 
@@ -70,7 +70,7 @@
 > ningxia-scraper@0.1.0 export:topics
 > tsx scripts/export-topics.ts --coverage
 
-# 关键词类目覆盖率报告 · 2026-12-18T06:18:08.497Z
+# 关键词类目覆盖率报告 · 2026-12-19T05:57:48.926Z
 
 总类目数: 26
 已覆盖类目: 26
