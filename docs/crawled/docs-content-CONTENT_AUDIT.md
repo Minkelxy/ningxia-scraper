@@ -6,7 +6,7 @@
 |------|-----|
 | 源仓库 | [Minkelxy/ningxia-tourism](https://github.com/Minkelxy/ningxia-tourism) |
 | 源路径 | [`docs/content/CONTENT_AUDIT.md`](https://github.com/Minkelxy/ningxia-tourism/blob/main/docs/content/CONTENT_AUDIT.md) |
-| 抓取日期(UTC) | 2026-12-28T07:47:24 |
+| 抓取日期(UTC) | 2026-12-29T07:55:21 |
 | 文件大小 | 45258 bytes |
 | 源 commit sha | `0e7c85b5f1bb` |
 

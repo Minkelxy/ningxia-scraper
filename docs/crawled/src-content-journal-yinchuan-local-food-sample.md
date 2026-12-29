@@ -6,7 +6,7 @@
 |------|-----|
 | 源仓库 | [Minkelxy/ningxia-tourism](https://github.com/Minkelxy/ningxia-tourism) |
 | 源路径 | [`src/content/journal/yinchuan-local-food-sample.md`](https://github.com/Minkelxy/ningxia-tourism/blob/main/src/content/journal/yinchuan-local-food-sample.md) |
-| 抓取日期(UTC) | 2026-12-28T07:47:24 |
+| 抓取日期(UTC) | 2026-12-29T07:55:21 |
 | 文件大小 | 2007 bytes |
 | 源 commit sha | `416f404a26c8` |
 
