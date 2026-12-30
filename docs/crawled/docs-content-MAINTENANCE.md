@@ -6,7 +6,7 @@
 |------|-----|
 | 源仓库 | [Minkelxy/ningxia-tourism](https://github.com/Minkelxy/ningxia-tourism) |
 | 源路径 | [`docs/content/MAINTENANCE.md`](https://github.com/Minkelxy/ningxia-tourism/blob/main/docs/content/MAINTENANCE.md) |
-| 抓取日期(UTC) | 2026-12-29T07:55:21 |
+| 抓取日期(UTC) | 2026-12-30T07:40:09 |
 | 文件大小 | 3300 bytes |
 | 源 commit sha | `13dfc13ee9f6` |
 
