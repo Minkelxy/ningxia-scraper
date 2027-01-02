@@ -6,7 +6,7 @@
 |------|-----|
 | 源仓库 | [Minkelxy/ningxia-tourism](https://github.com/Minkelxy/ningxia-tourism) |
 | 源路径 | [`src/content/journal/shizuishan-beyond-shahu-plan.md`](https://github.com/Minkelxy/ningxia-tourism/blob/main/src/content/journal/shizuishan-beyond-shahu-plan.md) |
-| 抓取日期(UTC) | 2027-01-01T07:54:04 |
+| 抓取日期(UTC) | 2027-01-02T07:33:40 |
 | 文件大小 | 2570 bytes |
 | 源 commit sha | `066b2755a2e2` |
 

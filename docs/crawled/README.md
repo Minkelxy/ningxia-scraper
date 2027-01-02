@@ -6,7 +6,7 @@
 |------|-----|
 | 源仓库 | [Minkelxy/ningxia-tourism](https://github.com/Minkelxy/ningxia-tourism) |
 | 源路径 | [`README.md`](https://github.com/Minkelxy/ningxia-tourism/blob/main/README.md) |
-| 抓取日期(UTC) | 2027-01-01T07:54:04 |
+| 抓取日期(UTC) | 2027-01-02T07:33:40 |
 | 文件大小 | 23952 bytes |
 | 源 commit sha | `95df2ff76321` |
 
